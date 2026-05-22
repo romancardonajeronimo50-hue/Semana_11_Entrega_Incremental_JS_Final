@@ -1,0 +1,4 @@
+v1.0-semana11-final
+
+Version final del incremento semanal.
+Incluye formulario funcional, validaciones completas, persistencia local, tabla dinamica, resumenes, exportacion CSV, pruebas y documentacion de entrega.

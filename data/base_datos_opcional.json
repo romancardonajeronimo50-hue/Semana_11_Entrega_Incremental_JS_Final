@@ -1,0 +1,44 @@
+{
+  "descripcion": "Estructura de datos opcional para documentar inscripciones del incremento Semana 11.",
+  "campos": [
+    "id",
+    "nombre",
+    "edad",
+    "telefono",
+    "correo",
+    "taller",
+    "jornada",
+    "fecha"
+  ],
+  "reglas_integridad": {
+    "nombre": "Texto obligatorio con minimo 3 caracteres.",
+    "edad": "Numero entero entre 12 y 100.",
+    "telefono": "Exactamente 10 digitos numericos.",
+    "correo": "Formato de correo electronico valido.",
+    "taller": "Debe pertenecer a web, huerta, finanzas o datos.",
+    "jornada": "Debe pertenecer a manana, tarde o sabado.",
+    "duplicados": "No se repite telefono o correo dentro del mismo taller."
+  },
+  "ejemplo": [
+    {
+      "id": "ejemplo-1",
+      "nombre": "Laura Perez",
+      "edad": 16,
+      "telefono": "3001234567",
+      "correo": "laura.perez@correo.com",
+      "taller": "web",
+      "jornada": "manana",
+      "fecha": "20/5/2026, 8:00:00 a. m."
+    },
+    {
+      "id": "ejemplo-2",
+      "nombre": "Carlos Rios",
+      "edad": 22,
+      "telefono": "3015557788",
+      "correo": "carlos.rios@correo.com",
+      "taller": "datos",
+      "jornada": "sabado",
+      "fecha": "20/5/2026, 10:30:00 a. m."
+    }
+  ]
+}
